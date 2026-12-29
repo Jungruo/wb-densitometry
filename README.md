@@ -58,4 +58,4 @@ wb-densitometry/
 ```
 
 ## License
-MIT License — 所有人都可以自由使用、修改和分发（详见 `LICENSE` 文件）。
+**PolyForm Noncommercial License 1.0.0** — 允许用于科研、教学、个人等非商业用途（可自由使用、修改、分发）；**禁止商业用途**。详见 `LICENSE` 文件。
