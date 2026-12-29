@@ -1,0 +1,66 @@
+{
+  "protein_name": "SERCA2a",
+  "control_name": "β-actin",
+  "lane_names": [
+    "泳道1",
+    "泳道2",
+    "泳道3"
+  ],
+  "reference_lane": "泳道1",
+  "imagej_home": "D:/ImageJ",
+  "target_images": [
+    {
+      "path": "D:/WB/example/ATP2A2-1.5S.Tif",
+      "label": "1.5S"
+    },
+    {
+      "path": "D:/WB/example/ATP2A2-2S.Tif",
+      "label": "2S"
+    }
+  ],
+  "control_image": {
+    "path": "D:/WB/example/actin-12s.Tif",
+    "label": "12S"
+  },
+  "target_rois": [
+    [
+      348,
+      483,
+      89,
+      118
+    ],
+    [
+      445,
+      477,
+      95,
+      121
+    ],
+    [
+      548,
+      475,
+      94,
+      120
+    ]
+  ],
+  "control_rois": [
+    [
+      272,
+      476,
+      101,
+      78
+    ],
+    [
+      379,
+      470,
+      97,
+      78
+    ],
+    [
+      482,
+      466,
+      100,
+      78
+    ]
+  ],
+  "output_dir": "D:/WB/example/output"
+}
